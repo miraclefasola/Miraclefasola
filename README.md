@@ -73,8 +73,10 @@ A multi-tenant hospital management platform that gives every patient in Nigeria 
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/fasolamiracle) · [X (@d__apexpredator)](https://x.com/d__apexpredator) · [Medium](https://medium.com/@mimidev) · [fasolamiracle001@gmail.com](mailto:fasolamiracle001@gmail.com)
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/0F766E/miraclefasola" alt="Contribution chart" />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/fasolamiracle"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/d__apexpredator"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://medium.com/@mimidev"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="mailto:fasolamiracle001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mimecore.com"><img src="https://img.shields.io/badge/MimeCore_Health-0F766E?style=for-the-badge&logoColor=white" alt="MimeCore Health"></a>
+</p>
