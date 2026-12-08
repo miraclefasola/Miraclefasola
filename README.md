@@ -76,5 +76,5 @@ A multi-tenant hospital management platform that gives every patient in Nigeria 
 [LinkedIn](https://www.linkedin.com/in/fasolamiracle) · [X (@d__apexpredator)](https://x.com/d__apexpredator) · [Medium](https://medium.com/@mimidev) · [fasolamiracle001@gmail.com](mailto:fasolamiracle001@gmail.com)
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MiracleFasola&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/0F766E/miraclefasola" alt="Contribution chart" />
 </div>
